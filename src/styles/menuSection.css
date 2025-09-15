@@ -1,0 +1,131 @@
+#menu-section {
+    width: 80vw;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    min-height: 90vh;
+    max-height: 100vh;
+}
+
+#menu-section>.menu-wrapper {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+#menu-section .menu-wrapper>.title {
+    width: 100%;
+    height: 10vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-size: 1.4rem;
+}
+
+#menu-section .categories-wrapper {
+    width: 100%;
+    display: flex;
+    margin-top: 5rem;
+}
+
+#menu-section .categories {
+    min-width: 30%;
+    max-width: 30%;
+    list-style: none;
+    height: 50vh;
+    display: flex;
+    flex-direction: column;
+    padding-right: 5rem;
+}
+
+.categories>li {
+    font-size: 1.2rem;
+    font-weight: 600;
+    padding: 1rem 2rem;
+    cursor: pointer;
+    border-radius: 1rem;
+}
+
+#menu-section .dishes-container {
+    width: 70%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4rem;
+    row-gap: 3rem;
+
+    max-height: 70vh;
+    overflow-y: auto;
+    margin-bottom: 5rem;
+
+    scroll-snap-type: mandatory;
+
+}
+
+.dishes-container::-webkit-scrollbar {
+    width: .3rem;
+}
+
+.dishes-container::-webkit-scrollbar-thumb {
+    border-radius: 1rem;
+    background-color: #ffffff4d;
+
+}
+
+#menu-section .dish-card-img {
+    width: 10rem;
+    height: 10rem;
+    border-radius: 50%;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    right: -2rem;
+}
+
+#menu-section .dish-details-1 {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    justify-content: space-between;
+    /* gap: 1rem; */
+    width: 70%;
+}
+
+.dish-details>h3 {
+    font-size: 1.4rem;
+}
+
+#menu-section .dish-details-1>p {
+    font-weight: normal;
+}
+
+.btn.cart-btn {
+    padding: .6rem 1.6rem;
+    font-size: 1rem;
+}
+
+
+img.dish-card-img {
+    object-fit: cover;
+    box-shadow: 5px 7px 10px #00000043;
+}
+
+.cta-dish {
+    margin-top: 1rem;
+    align-items: center;
+    font-size: 1.4rem;
+    font-weight: bold;
+}
+
+#menu-section .dish-item {
+    height: 15rem;
+    max-height: 15rem;
+    display: flex;
+    align-items: flex-start;
+}
+
+
+#menu-section .selected-category {
+    background-color: var(--bg-accent);
+}

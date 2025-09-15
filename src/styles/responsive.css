@@ -1,0 +1,30 @@
+@media screen and (width < 1900px) {
+    #menu-section {
+        width: 90vw;
+    }
+
+    #menu-section .categories {
+        min-width: 20%;
+        max-width: 20%;
+        padding-right: 2rem;
+    }
+
+    #menu-section .dishes-container {
+        width: 80%;
+    }
+}
+
+
+@media screen and (width < 1500px) {
+
+    #menu-section {
+        width: 95vw;
+    }
+
+    #menu-section .dishes-container {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(30rem, 1fr));
+
+    }
+
+}
